@@ -1,14 +1,14 @@
 export const IMAGE_PRESETS = [
-  { label: 'Luxury Parlour Studio', url: '/images/hero-salon.jpg' },
-  { label: 'Precision Haircut', url: '/images/service-haircut.jpg' },
-  { label: 'Beard Sculpting Ritual', url: '/images/service-beard.jpg' },
-  { label: 'Color & Hair Styling', url: '/images/service-color.jpg' },
-  { label: 'Botanical Spa Facial', url: '/images/service-facial.jpg' },
-  { label: 'Grooming Tools & Needs', url: '/images/gallery-tools.jpg' },
-  { label: 'Occasion Styling', url: '/images/service-bridal.jpg' },
-  { label: 'Founder Portrait', url: '/images/owner-portrait.jpg' },
-  { label: 'Keratin Gloss & Blowout', url: '/images/service-keratin.jpg' },
-  { label: 'Wash Lounge & Care Bar', url: '/images/gallery-lounge.jpg' },
+  { label: 'Luxury Parlour Studio', url: './images/hero-salon.jpg' },
+  { label: 'Precision Haircut', url: './images/service-haircut.jpg' },
+  { label: 'Beard Sculpting Ritual', url: './images/service-beard.jpg' },
+  { label: 'Color & Hair Styling', url: './images/service-color.jpg' },
+  { label: 'Botanical Spa Facial', url: './images/service-facial.jpg' },
+  { label: 'Grooming Tools & Needs', url: './images/gallery-tools.jpg' },
+  { label: 'Occasion Styling', url: './images/service-bridal.jpg' },
+  { label: 'Founder Portrait', url: './images/owner-portrait.jpg' },
+  { label: 'Keratin Gloss & Blowout', url: './images/service-keratin.jpg' },
+  { label: 'Wash Lounge & Care Bar', url: './images/gallery-lounge.jpg' },
 ];
 
 export const DEFAULT_SITE_SETTINGS = {
@@ -18,7 +18,7 @@ export const DEFAULT_SITE_SETTINGS = {
   heroTitle: 'Sharp Cuts, Classic Shaves & Timeless Style',
   heroSubtitle:
     "Step into Subbu Men's Parlour for precision haircuts, artisan beard sculpting, hot-towel shaves, and restorative grooming rituals crafted exclusively for the modern gentleman.",
-  heroImage: '/images/hero-salon.jpg',
+  heroImage: './images/hero-salon.jpg',
   heroPrimaryCta: 'Book Appointment',
   heroSecondaryCta: 'Explore Services',
   address: '428 Heritage Boulevard, Suite 12, Jubilee Hills, Hyderabad 500033',
@@ -50,7 +50,7 @@ export const DEFAULT_SERVICES = [
     price: 1200,
     duration: '45 mins',
     featured: true,
-    image: '/images/service-haircut.jpg',
+    image: './images/service-haircut.jpg',
     description:
       'Personalized style consultation, invigorating scalp cleanse, tailored scissor-over-comb or taper fade cut, and matte or gloss blow-dry finish.',
   },
@@ -61,7 +61,7 @@ export const DEFAULT_SERVICES = [
     price: 900,
     duration: '40 mins',
     featured: true,
-    image: '/images/service-beard.jpg',
+    image: './images/service-beard.jpg',
     description:
       'Eucalyptus steam towel compress, straight-razor line-up, precision beard shaping, chilled botanical mist, and cedarwood beard elixir.',
   },
@@ -72,7 +72,7 @@ export const DEFAULT_SERVICES = [
     price: 2200,
     duration: '60 mins',
     featured: true,
-    image: '/images/service-facial.jpg',
+    image: './images/service-facial.jpg',
     description:
       'Deep pore steam purification, gentle enzyme exfoliation, sculpting facial massage, and calming amber serum hydration.',
   },
@@ -83,7 +83,7 @@ export const DEFAULT_SERVICES = [
     price: 2800,
     duration: '75 mins',
     featured: false,
-    image: '/images/service-color.jpg',
+    image: './images/service-color.jpg',
     description:
       'Ammonia-free tone blending and dimensional gloss tailored for subtle grey coverage or a fresh, rich natural finish.',
   },
@@ -94,7 +94,7 @@ export const DEFAULT_SERVICES = [
     price: 4800,
     duration: '120 mins',
     featured: false,
-    image: '/images/service-keratin.jpg',
+    image: './images/service-keratin.jpg',
     description:
       'Frizz-taming amino-keratin infusion that restores healthy shine, softens coarse hair, and makes daily styling effortless.',
   },
@@ -105,7 +105,7 @@ export const DEFAULT_SERVICES = [
     price: 4500,
     duration: '105 mins',
     featured: false,
-    image: '/images/service-bridal.jpg',
+    image: './images/service-bridal.jpg',
     description:
       'Full executive grooming experience including signature haircut, royal beard sculpt, de-tan facial glow, and event-ready hair styling.',
   },
@@ -117,7 +117,7 @@ export const DEFAULT_GALLERY = [
     title: 'Precision Scissor Craft',
     category: 'Haircuts & Styling',
     caption: 'Bespoke textured taper finished with scissor-over-comb precision.',
-    image: '/images/service-haircut.jpg',
+    image: './images/service-haircut.jpg',
     featured: true,
   },
   {
@@ -125,7 +125,7 @@ export const DEFAULT_GALLERY = [
     title: "The Flagship Men's Parlour",
     category: 'Parlour Interior & Needs',
     caption: 'Arched champagne-brass mirrors, cognac leather chairs, and warm architectural lighting.',
-    image: '/images/hero-salon.jpg',
+    image: './images/hero-salon.jpg',
     featured: true,
   },
   {
@@ -133,7 +133,7 @@ export const DEFAULT_GALLERY = [
     title: 'Hot Towel Beard Ritual',
     category: 'Customer Services',
     caption: 'Relaxing steam-towel sculpt and straight-razor detailing for an immaculate finish.',
-    image: '/images/service-beard.jpg',
+    image: './images/service-beard.jpg',
     featured: true,
   },
   {
@@ -141,7 +141,7 @@ export const DEFAULT_GALLERY = [
     title: 'Dimensional Hair Styling',
     category: 'Customer Services',
     caption: 'Modern styling and rich natural tone finishing crafted to suit every client.',
-    image: '/images/service-color.jpg',
+    image: './images/service-color.jpg',
     featured: true,
   },
   {
@@ -149,7 +149,7 @@ export const DEFAULT_GALLERY = [
     title: 'Artisan Tools & Elixirs',
     category: 'Parlour Interior & Needs',
     caption: 'Japanese forged shears, brass combs, boar-bristle brushes, and botanical serums.',
-    image: '/images/gallery-tools.jpg',
+    image: './images/gallery-tools.jpg',
     featured: true,
   },
   {
@@ -157,7 +157,7 @@ export const DEFAULT_GALLERY = [
     title: 'Restorative Spa Suite',
     category: 'Customer Services',
     caption: 'Warm linen compresses and small-batch essential oils in our quiet ritual suite.',
-    image: '/images/service-facial.jpg',
+    image: './images/service-facial.jpg',
     featured: true,
   },
   {
@@ -165,7 +165,7 @@ export const DEFAULT_GALLERY = [
     title: 'Smooth Keratin Finish',
     category: 'Haircuts & Styling',
     caption: 'Healthy, frizz-free texture with effortless volume and lasting shine.',
-    image: '/images/service-keratin.jpg',
+    image: './images/service-keratin.jpg',
     featured: false,
   },
   {
@@ -173,7 +173,7 @@ export const DEFAULT_GALLERY = [
     title: 'The Botanical Wash Lounge',
     category: 'Parlour Interior & Needs',
     caption: 'Ergonomic reclining wash basins stocked with sulfate-free parlour treatments.',
-    image: '/images/gallery-lounge.jpg',
+    image: './images/gallery-lounge.jpg',
     featured: false,
   },
 ];
@@ -181,7 +181,7 @@ export const DEFAULT_GALLERY = [
 export const DEFAULT_OWNER = {
   name: 'Subramanyam "Subbu" Rao',
   role: 'Founder & Master Barber',
-  photo: '/images/owner-portrait.jpg',
+  photo: './images/owner-portrait.jpg',
   experience: '16+ Years',
   location: 'Hyderabad · Classic & Modern Barbering',
   quote:
@@ -238,7 +238,7 @@ export const DEFAULT_TEAM = [
     specialty: 'Signature Fades & Classic Barbering',
     experience: '16 yrs exp',
     phone: '+91 98480 77810',
-    image: '/images/owner-portrait.jpg',
+    image: './images/owner-portrait.jpg',
   },
   {
     id: 'tm-2',
@@ -246,7 +246,7 @@ export const DEFAULT_TEAM = [
     specialty: 'Beard Sculpting & Hot Towel Shaves',
     experience: '9 yrs exp',
     phone: '+91 98480 77812',
-    image: '/images/service-beard.jpg',
+    image: './images/service-beard.jpg',
   },
   {
     id: 'tm-3',
@@ -254,7 +254,7 @@ export const DEFAULT_TEAM = [
     specialty: 'Haircuts, Color & Grooming Facials',
     experience: '11 yrs exp',
     phone: '+91 98480 77811',
-    image: '/images/service-haircut.jpg',
+    image: './images/service-haircut.jpg',
   },
 ];
 

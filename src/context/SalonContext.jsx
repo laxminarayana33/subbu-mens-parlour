@@ -25,12 +25,16 @@ const buildInitialState = () => ({
   messageLog: DEFAULT_MESSAGE_LOG,
 });
 
+const fixImg = (url) =>
+  typeof url === 'string' && url.startsWith('/images/') ? `.${url}` : url;
+
 const loadState = () => {
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) return buildInitialState();
     const parsed = JSON.parse(raw);
     const mergedSettings = { ...DEFAULT_SITE_SETTINGS, ...(parsed.siteSettings || {}) };
+    mergedSettings.heroImage = fixImg(mergedSettings.heroImage);
     const adminDigits = String(mergedSettings.adminPhone || '').replace(/\D/g, '').slice(-10);
     if (!adminDigits || adminDigits === '9848077810') {
       mergedSettings.adminPhone = DEFAULT_SITE_SETTINGS.adminPhone;
@@ -39,11 +43,16 @@ const loadState = () => {
     if (!barberDigits || barberDigits === '9848077810') {
       mergedSettings.barberNotificationPhone = DEFAULT_SITE_SETTINGS.barberNotificationPhone;
     }
+    const mergedOwner = { ...DEFAULT_OWNER, ...(parsed.owner || {}) };
+    mergedOwner.photo = fixImg(mergedOwner.photo);
     return {
       ...buildInitialState(),
       ...parsed,
       siteSettings: mergedSettings,
-      owner: { ...DEFAULT_OWNER, ...(parsed.owner || {}) },
+      owner: mergedOwner,
+      services: (parsed.services || DEFAULT_SERVICES).map((s) => ({ ...s, image: fixImg(s.image) })),
+      gallery: (parsed.gallery || DEFAULT_GALLERY).map((g) => ({ ...g, image: fixImg(g.image) })),
+      team: (parsed.team || DEFAULT_TEAM).map((t) => ({ ...t, image: fixImg(t.image) })),
     };
   } catch {
     return buildInitialState();

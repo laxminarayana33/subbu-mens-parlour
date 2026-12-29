@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { AnimatePresence, MotionConfig, motion } from 'framer-motion';
-import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
+import { HashRouter, Route, Routes, useLocation } from 'react-router-dom';
 import { SalonProvider } from './context/SalonContext';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
@@ -105,7 +105,7 @@ export default function App() {
   return (
     <MotionConfig reducedMotion="user">
       <SalonProvider>
-        <BrowserRouter>
+        <HashRouter>
           <ScrollToTop />
           <div className="min-h-screen flex flex-col bg-[#FAF7F2]">
             <Navbar />
@@ -113,7 +113,7 @@ export default function App() {
             <Footer />
             <ToastStack />
           </div>
-        </BrowserRouter>
+        </HashRouter>
       </SalonProvider>
     </MotionConfig>
   );

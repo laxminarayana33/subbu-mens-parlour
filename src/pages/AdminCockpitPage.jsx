@@ -154,7 +154,7 @@ function AdminCockpitContent({ onLogout }) {
     price: 1200,
     duration: '45 mins',
     description: '',
-    image: '/images/service-haircut.jpg',
+    image: './images/service-haircut.jpg',
     featured: false,
   });
 
@@ -165,7 +165,7 @@ function AdminCockpitContent({ onLogout }) {
     title: '',
     category: 'Customer Services',
     caption: '',
-    image: '/images/service-haircut.jpg',
+    image: './images/service-haircut.jpg',
   });
 
   // Booking Message Inspector Modal
@@ -182,7 +182,7 @@ function AdminCockpitContent({ onLogout }) {
     specialty: '',
     experience: '',
     phone: '',
-    image: '/images/service-haircut.jpg',
+    image: './images/service-haircut.jpg',
   });
 
   // Site Settings Local State
@@ -228,7 +228,7 @@ function AdminCockpitContent({ onLogout }) {
       price: 1500,
       duration: '45 mins',
       description: '',
-      image: '/images/service-haircut.jpg',
+      image: './images/service-haircut.jpg',
       featured: false,
     });
     setServiceModalOpen(true);
@@ -266,7 +266,7 @@ function AdminCockpitContent({ onLogout }) {
       title: '',
       category: 'Customer Services',
       caption: '',
-      image: '/images/hero-salon.jpg',
+      image: './images/hero-salon.jpg',
     });
     setGalleryModalOpen(true);
   };
@@ -1122,7 +1122,7 @@ function AdminCockpitContent({ onLogout }) {
                         specialty: '',
                         experience: '',
                         phone: '',
-                        image: '/images/service-haircut.jpg',
+                        image: './images/service-haircut.jpg',
                       });
                     }}
                     className="rounded-xl bg-[#141210] text-[#DFBE82] px-4 py-2 text-xs font-semibold uppercase tracking-[0.14em] cursor-pointer"
