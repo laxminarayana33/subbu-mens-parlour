@@ -1,4 +1,4 @@
-import { Award, Mail, MapPin, Phone, Quote, Scissors } from 'lucide-react';
+import { Award, MapPin, Phone, Quote, Scissors } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useSalon } from '../context/SalonContext';
 import AnimatedCounter from '../components/AnimatedCounter';
@@ -161,12 +161,6 @@ export default function AboutPage() {
                 <a href={`tel:${owner.phone}`} className="inline-flex items-center gap-1.5 hover:text-[#DFBE82]">
                   <Phone className="h-3.5 w-3.5 text-[#DFBE82]" />
                   {owner.phone}
-                </a>
-              )}
-              {owner.email && (
-                <a href={`mailto:${owner.email}`} className="inline-flex items-center gap-1.5 hover:text-[#DFBE82]">
-                  <Mail className="h-3.5 w-3.5 text-[#DFBE82]" />
-                  {owner.email}
                 </a>
               )}
               {owner.instagram && (

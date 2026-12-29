@@ -854,20 +854,12 @@ function AdminCockpitContent({ onLogout }) {
                     onChange={(e) => setOwnerForm({ ...ownerForm, location: e.target.value })}
                   />
                 </label>
-                <label className="block">
+                <label className="block sm:col-span-2">
                   <span className={labelClass}>Owner Phone</span>
                   <input
                     className={inputClass}
                     value={ownerForm.phone}
                     onChange={(e) => setOwnerForm({ ...ownerForm, phone: e.target.value })}
-                  />
-                </label>
-                <label className="block">
-                  <span className={labelClass}>Owner Email</span>
-                  <input
-                    className={inputClass}
-                    value={ownerForm.email}
-                    onChange={(e) => setOwnerForm({ ...ownerForm, email: e.target.value })}
                   />
                 </label>
               </div>
@@ -1258,15 +1250,7 @@ function AdminCockpitContent({ onLogout }) {
                   }
                 />
               </label>
-              <label className="block">
-                <span className={labelClass}>Contact Email</span>
-                <input
-                  className={inputClass}
-                  value={settingsForm.email}
-                  onChange={(e) => setSettingsForm({ ...settingsForm, email: e.target.value })}
-                />
-              </label>
-              <label className="block">
+              <label className="block sm:col-span-2">
                 <span className={labelClass}>Copyright Text</span>
                 <input
                   className={inputClass}

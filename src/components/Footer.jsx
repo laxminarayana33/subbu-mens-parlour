@@ -1,4 +1,4 @@
-import { Clock, Mail, MapPin, Phone, Scissors } from 'lucide-react';
+import { Clock, MapPin, Phone, Scissors } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useSalon } from '../context/SalonContext';
 import { FacebookIcon, InstagramIcon, XIcon, YoutubeIcon } from './BrandIcons';
@@ -106,12 +106,6 @@ export default function Footer() {
                 <Phone className="h-4 w-4 text-[#DFBE82] shrink-0" />
                 <a href={`tel:${siteSettings.phone}`} className="hover:text-[#DFBE82] transition-colors">
                   {siteSettings.phone}
-                </a>
-              </li>
-              <li className="flex items-center gap-3">
-                <Mail className="h-4 w-4 text-[#DFBE82] shrink-0" />
-                <a href={`mailto:${siteSettings.email}`} className="hover:text-[#DFBE82] transition-colors">
-                  {siteSettings.email}
                 </a>
               </li>
             </ul>

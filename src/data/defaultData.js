@@ -21,12 +21,11 @@ export const DEFAULT_SITE_SETTINGS = {
   heroImage: './images/hero-salon.jpg',
   heroPrimaryCta: 'Book Appointment',
   heroSecondaryCta: 'Explore Services',
-  address: '428 Heritage Boulevard, Suite 12, Jubilee Hills, Hyderabad 500033',
-  cityShort: 'Jubilee Hills, Hyderabad',
-  phone: '+91 98480 22419',
+  address: 'Near Borra Hanuman Temple, Subhash Road, Siddipet, 502103',
+  cityShort: 'Siddipet',
+  phone: '96403 46890',
   barberNotificationPhone: '9951665857',
   adminPhone: '9951665857',
-  email: 'concierge@subbumensparlour.com',
   hours: [
     { days: 'Mon – Fri', time: '10:00 AM – 8:30 PM' },
     { days: 'Saturday', time: '9:30 AM – 9:00 PM' },
@@ -183,7 +182,7 @@ export const DEFAULT_OWNER = {
   role: 'Founder & Master Barber',
   photo: './images/owner-portrait.jpg',
   experience: '16+ Years',
-  location: 'Hyderabad · Classic & Modern Barbering',
+  location: 'Siddipet, Telangana · Classic & Modern Barbering',
   quote:
     'A great haircut should never announce itself loudly — it should simply make every gentleman walk out with unmistakable confidence.',
   bio: "With over sixteen years perfecting classic barbering, sharp fades, and traditional hot-towel shaves, Subbu founded Subbu Men's Parlour in 2014 to blend old-world grooming craftsmanship with modern comfort. Every chair, blade, and grooming ritual reflects his personal commitment to precision and hygiene.",
@@ -192,8 +191,7 @@ export const DEFAULT_OWNER = {
     'Artisan Straight-Razor & Hot-Towel Shave Certification',
     'Advanced Men’s Scalp, Hair Care & Grooming Aesthetics',
   ],
-  email: 'subbu@subbumensparlour.com',
-  phone: '+91 98480 22419',
+  phone: '96403 46890',
   instagram: 'https://instagram.com',
 };
 

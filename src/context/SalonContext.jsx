@@ -35,6 +35,19 @@ const loadState = () => {
     const parsed = JSON.parse(raw);
     const mergedSettings = { ...DEFAULT_SITE_SETTINGS, ...(parsed.siteSettings || {}) };
     mergedSettings.heroImage = fixImg(mergedSettings.heroImage);
+    if (
+      !mergedSettings.address ||
+      mergedSettings.address.includes('Jubilee Hills')
+    ) {
+      mergedSettings.address = DEFAULT_SITE_SETTINGS.address;
+      mergedSettings.cityShort = DEFAULT_SITE_SETTINGS.cityShort;
+    }
+    if (
+      !mergedSettings.phone ||
+      mergedSettings.phone.replace(/\D/g, '').endsWith('9848022419')
+    ) {
+      mergedSettings.phone = DEFAULT_SITE_SETTINGS.phone;
+    }
     const adminDigits = String(mergedSettings.adminPhone || '').replace(/\D/g, '').slice(-10);
     if (!adminDigits || adminDigits === '9848077810') {
       mergedSettings.adminPhone = DEFAULT_SITE_SETTINGS.adminPhone;
@@ -45,6 +58,15 @@ const loadState = () => {
     }
     const mergedOwner = { ...DEFAULT_OWNER, ...(parsed.owner || {}) };
     mergedOwner.photo = fixImg(mergedOwner.photo);
+    if (mergedOwner.location?.includes('Hyderabad')) {
+      mergedOwner.location = DEFAULT_OWNER.location;
+    }
+    if (
+      !mergedOwner.phone ||
+      mergedOwner.phone.replace(/\D/g, '').endsWith('9848022419')
+    ) {
+      mergedOwner.phone = DEFAULT_OWNER.phone;
+    }
     return {
       ...buildInitialState(),
       ...parsed,
